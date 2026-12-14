@@ -12,10 +12,7 @@ first half; the twist is the summarizer persona in the second.
 
 import os
 
-ENTRY = (
-    "I force-pushed to main on Friday and summarized "
-    "your commits into oral history."
-)
+ENTRY = "I force-pushed to main on Friday and summarized your commits into oral history."
 
 OUTPUT_PATH = "/output/entry.txt"
 
